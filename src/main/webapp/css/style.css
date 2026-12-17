@@ -1,0 +1,533 @@
+
+/* =================================
+   SKILLBRIDGE - DARK PREMIUM THEME
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg: #080d1b;
+    --surface: #111a2e;
+    --surface-light: #192541;
+    --primary: #6366f1;
+    --secondary: #8b5cf6;
+    --blue: #38bdf8;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --border: #26334d;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+/* Navigation Bar */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: rgba(17, 26, 46, 0.95);
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.25);
+}
+
+header h2 {
+    color: var(--blue);
+    font-size: 28px;
+    font-weight: 800;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--muted);
+    margin-left: 25px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--blue);
+}
+
+/* Homepage Hero Section */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background:
+        radial-gradient(circle at 20% 30%, rgba(99,102,241,0.18), transparent 40%),
+        radial-gradient(circle at 80% 70%, rgba(139,92,246,0.18), transparent 40%),
+        var(--bg);
+}
+
+.hero h1 {
+    color: var(--text);
+    font-size: 48px;
+    max-width: 750px;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    color: var(--muted);
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+
+button {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(99, 102, 241, 0.35);
+}
+
+/* Login Page */
+
+.login-container {
+    width: 400px;
+    max-width: 90%;
+    margin: 100px auto;
+    padding: 40px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.35);
+    text-align: center;
+}
+
+.login-container h1 {
+    color: var(--blue);
+    margin-bottom: 12px;
+}
+
+.login-container p {
+    color: var(--muted);
+    margin-bottom: 25px;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 18px;
+    background: var(--bg);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    font-size: 15px;
+    outline: none;
+}
+
+.login-container input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(99,102,241,0.15);
+}
+
+.login-container button {
+    width: 100%;
+}
+
+.login-container a {
+    color: var(--blue);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+        padding: 20px;
+    }
+
+    nav a {
+        margin: 0 8px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .login-container {
+        margin: 50px auto;
+        padding: 28px;
+    }
+}
+
+
+/* =================================
+   SKILLBRIDGE PREMIUM DASHBOARD
+================================= */
+
+.dashboard-body {
+    background: #080d1b;
+    color: #f1f5f9;
+}
+
+.dashboard-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 255px;
+    min-height: 100vh;
+    background: #0e172a;
+    border-right: 1px solid #26334d;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+}
+
+.brand {
+    font-size: 27px;
+    color: #38bdf8;
+    margin-bottom: 45px;
+}
+
+.brand span {
+    color: #a78bfa;
+}
+
+.sidebar-label,
+.topbar-label,
+.welcome-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #64748b;
+}
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.sidebar-nav a,
+.sidebar-bottom a {
+    color: #94a3b8;
+    text-decoration: none;
+    padding: 14px;
+    border-radius: 10px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.sidebar-nav a:hover,
+.sidebar-nav a.active {
+    color: white;
+    background: linear-gradient(135deg, #3730a3, #6d28d9);
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+    border-top: 1px solid #26334d;
+    padding-top: 20px;
+}
+
+/* MAIN CONTENT */
+
+.dashboard-main {
+    flex: 1;
+    margin-left: 255px;
+    padding: 35px 45px;
+    min-width: 0;
+}
+
+.dashboard-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.dashboard-topbar h2 {
+    font-size: 27px;
+    margin-top: 7px;
+}
+
+.user-badge {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #111a2e;
+    border: 1px solid #26334d;
+    padding: 10px 16px;
+    border-radius: 30px;
+    color: #e2e8f0;
+}
+
+.user-avatar {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg, #3b82f6, #9333ea);
+    font-weight: bold;
+}
+
+/* WELCOME CARD */
+
+.welcome-card {
+    position: relative;
+    overflow: hidden;
+    padding: 45px;
+    border-radius: 20px;
+    background: linear-gradient(120deg, #172554, #312e81, #581c87);
+    border: 1px solid #4f46e5;
+    margin-bottom: 40px;
+}
+
+.welcome-label {
+    color: #c4b5fd;
+    margin-bottom: 18px;
+}
+
+.welcome-card h1 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.welcome-card p {
+    max-width: 620px;
+    line-height: 1.8;
+    color: #dbeafe;
+    margin-bottom: 25px;
+}
+
+.dashboard-button {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    background: linear-gradient(135deg, #3b82f6, #9333ea);
+    padding: 13px 22px;
+    border-radius: 9px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.dashboard-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px #6366f155;
+}
+
+.welcome-decoration {
+    position: absolute;
+    right: 50px;
+    top: 10px;
+    font-size: 180px;
+    color: #ffffff18;
+}
+
+/* SECTION HEADING */
+
+.section-heading {
+    margin-bottom: 22px;
+}
+
+.section-heading h2 {
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.section-heading p {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+/* FEATURE CARDS */
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.feature-card {
+    display: block;
+    text-decoration: none;
+    color: #f1f5f9;
+    background: #111a2e;
+    border: 1px solid #26334d;
+    border-radius: 16px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    border-color: #6366f1;
+    box-shadow: 0 10px 30px #00000040;
+}
+
+.feature-icon {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 13px;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.blue-icon {
+    background: #1e3a8a;
+    color: #60a5fa;
+}
+
+.purple-icon {
+    background: #4c1d95;
+    color: #c4b5fd;
+}
+
+.cyan-icon {
+    background: #164e63;
+    color: #67e8f9;
+}
+
+.pink-icon {
+    background: #831843;
+    color: #f9a8d4;
+}
+
+.green-icon {
+    background: #14532d;
+    color: #86efac;
+}
+
+.feature-card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    color: #94a3b8;
+    font-size: 14px;
+    line-height: 1.7;
+    min-height: 48px;
+    margin-bottom: 18px;
+}
+
+.feature-card span {
+    color: #60a5fa;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* FOOTER */
+
+.dashboard-footer {
+    text-align: center;
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 45px;
+    padding: 20px;
+    border-top: 1px solid #26334d;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 1000px) {
+    .feature-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .dashboard-main {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 650px) {
+    .sidebar {
+        position: relative;
+        width: 100%;
+        min-height: auto;
+    }
+
+    .dashboard-layout {
+        display: block;
+    }
+
+    .sidebar-nav {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .sidebar-bottom {
+        margin-top: 20px;
+    }
+
+    .dashboard-main {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    .dashboard-topbar {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .welcome-card {
+        padding: 28px;
+    }
+
+    .welcome-card h1 {
+        font-size: 26px;
+    }
+
+    .welcome-decoration {
+        display: none;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+}
+.welcome-actions {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    align-items: center;
+}
