@@ -6,8 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SkillBridge | Career Analyzer</title>
-<link rel="stylesheet" href="/skillbridge/css/style.css?v=999"><body>
-
+<link rel="stylesheet" href="${pageContext.request.contextPath}/css/style.css?v=1000">
     <header>
         <h2>SkillBridge</h2>
         <nav>
